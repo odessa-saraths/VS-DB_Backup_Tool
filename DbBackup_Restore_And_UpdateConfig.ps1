@@ -113,6 +113,14 @@ function Write-Info($msg)  { Write-Host "[INFO ] $msg" -ForegroundColor Cyan }
 function Write-Warn($msg)  { Write-Host "[WARN ] $msg" -ForegroundColor Yellow }
 function Write-Err ($msg)  { Write-Host "[ERROR] $msg" -ForegroundColor Red }
 
+Write-Warn "=============================================================================="
+Write-Warn "Task         : Database Back and Restore"
+Write-Warn "Description  : Get Database from a Server/Path. Supports External Tools from Visual Studio, with one Click."
+Write-Warn "Version      : 1.0.0"
+Write-Warn "Author       : Sarath S"
+Write-Warn "Help         : [More Information](https://github.com/odessa-saraths/VS-DB_Backup_Tool/tree/main)"
+Write-Warn "=============================================================================="
+
 function Get-RepoRoot([string]$start) {
   $dir = Resolve-Path $start
   while ($true) {
